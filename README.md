@@ -1,5 +1,7 @@
 # leetgpu-softmax
 
+> **Deprecated:** this repository has moved to [bryanzhang/leetgpu-cuda](https://github.com/bryanzhang/leetgpu-cuda/tree/main/softmax), directory `softmax/`, with its full history. It is archived and no longer updated.
+
 A local stand-in for the LeetGPU [Softmax](https://leetgpu.com/challenges/softmax) judge,
 for iterating without using the daily submission limit.
 
